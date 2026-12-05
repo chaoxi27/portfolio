@@ -46,6 +46,11 @@ const SITE_DATA = {
       key: "community",
       label: "社区分析类",
       desc: "从社区反馈归纳争议驱动因素，对照产品策略与数据，判断运营边界与可操作空间"
+    },
+    {
+      key: "marketing",
+      label: "市场营销类",
+      desc: "线下营销活动复盘，沿宣发、票务、预约、现场四个环节拆解设计结构与执行问题，识别风险节点并评估对活动目标的影响"
     }
   ],
 
@@ -118,6 +123,15 @@ const SITE_DATA = {
       title: "女主党与代入党之争",
       subtitle: "国乙社区 · 运营视角",
       tags: ["社区生态分析", "策略对比", "方法论迁移"],
+    },
+
+    /* ===== 市场营销类 ===== */
+    {
+      id: "red-land",
+      group: "marketing",
+      title: "Redland 2026 线下活动拆解复盘",
+      subtitle: "小红书 Redland · 上海复兴岛",
+      tags: ["线下活动复盘", "宣发 / 票务 / 预约", "风险节点", "执行问题"],
     }
   ],
 
@@ -130,8 +144,7 @@ const SITE_DATA = {
         { name: "崩坏3", detail: "572 天" },
         { name: "绝区零", detail: "276 天" },
         { name: "明日方舟" },
-        { name: "重返未来：1999" },
-        { name: "忘却前夜" }
+        { name: "重返未来：1999" }
       ]
     },
     {
@@ -143,15 +156,21 @@ const SITE_DATA = {
       ]
     },
     {
-      category: "独立游戏",
+      category: "模拟经营",
       items: [
         { name: "星露谷", detail: "110h+" },
+        { name: "露玛岛" },
+        { name: "药剂工艺" },
+        { name: "双点医院", detail: "20h+" }
+      ]
+    },
+    {
+      category: "独立游戏",
+      items: [
         { name: "杀戮尖塔", detail: "50h+" },
         { name: "Balatro 小丑牌", detail: "30h+" },
         { name: "极乐迪斯科", detail: "20h+" },
-        { name: "火山的女儿" },
-        { name: "露玛岛" },
-        { name: "药剂工艺" }
+        { name: "火山的女儿", detail: "20h+" }
       ]
     },
     {
