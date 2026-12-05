@@ -387,6 +387,12 @@ a {
   border-radius: 8px;
 }
 
+/* Redland 复盘图片：统一缩小并居中 */
+.project-card[data-id="red-land"] .md-img {
+  max-width: min(600px, 100%);
+  margin: 16px auto;
+}
+
 .float-collapse {
   position: fixed;
   right: 28px;
